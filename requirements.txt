@@ -1,0 +1,3 @@
+mediapipe>=0.10.14
+opencv-python
+pydirectinput==1.0.4; sys_platform == "win32"
